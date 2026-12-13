@@ -26,6 +26,7 @@ requirements:
   run:
     - python
     - charset-normalizer
+    - platformdirs
     - pywin32  # [win]
 
 test:
