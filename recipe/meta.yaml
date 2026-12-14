@@ -28,6 +28,7 @@ requirements:
     - charset-normalizer
     - platformdirs
     - pywin32  # [win]
+    - tabulate
 
 test:
   imports:
